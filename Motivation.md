@@ -2,7 +2,9 @@ Climate Change Chart
 
 What if tracking climate change was as easy as checking the price of Bitcoin? 
 
-(mockup)
+![First mockup](http://carbondoomsday.com/assets/mockup.png)
+
+(Download the mockup `.sketch` file [here](https://files.gitter.im/giving-a-fuck-about-climate-change/Lobby/VCrG/Global-Average-CO2.sketch))
 
 Every day, NOAA scientists carefully measure the carbon dioxide in Earth's atmosphere from Mauna Loa, Hawaii. This important data is public but hard to digest. We want to empower everyone around the world to use it.
 
