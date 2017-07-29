@@ -1,4 +1,4 @@
-# The Carbon Doomsday Team and Contributors (alphabetical)
+# The Carbon Doomsday Team
 
 Dan Walsh, Digital Marketer, San Francisco, USA
 
