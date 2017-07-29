@@ -1,4 +1,4 @@
-# How to Use This Data in Your Own Project
+# Use This Data in Your Own Project
 
 ![Purin Phanichphant's "Connect Our Efforts"](http://payload512.cargocollective.com/1/11/366961/12545237/PortfolioSlides2.013_670.png)
 How can we apply climate data in new ways?
