@@ -6,10 +6,10 @@
 * And how can we stimulate the creation of more "Open Climate" APIs, beyond what carbon dioxide featured on Carbon Doomsday?
 
 ## Submit An Idea
-If you have an idea or a potential solution that would use the Carbon Doomsday API and want to share it with us, [please use this form.](https://docs.google.com/forms/d/e/1FAIpQLScWObxJHjnV8uMW9ywqZRo2kgFYNZKmE7aGfhrsTxS-yWXGhw/viewform).
+If you have an idea or a potential solution that would use the Carbon Doomsday API and want to share it with us, [Click here to share your idea](https://docs.google.com/forms/d/e/1FAIpQLScWObxJHjnV8uMW9ywqZRo2kgFYNZKmE7aGfhrsTxS-yWXGhw/viewform).
 
 ## Full List of Project Ideas
-[Here's all the great ideas we've seen for using the Carbon Doomsday API](https://docs.google.com/spreadsheets/d/1K2vnUnuCoTadRY-8XpUz9sH4JrzAX9odLnniiOa1780/edit?usp=sharing)
+Here's all the great ideas we've seen for using the Carbon Doomsday API: [Click here to see list of all API ideas](https://docs.google.com/spreadsheets/d/1K2vnUnuCoTadRY-8XpUz9sH4JrzAX9odLnniiOa1780/edit?usp=sharing)
 
-_A Photo of Purin Phanichphant's "Connect Our Efforts"_ ([http://purincess.com](http://purincess.com)
+_A Photo of Purin Phanichphant's "Connect Our Efforts"_ ([http://purincess.com](http://purincess.com))
 ![Purin Phanichphant's "Connect Our Efforts"](http://payload512.cargocollective.com/1/11/366961/12545237/PortfolioSlides2.013_670.png "Purin Phanichphant's 'Connect Our Efforts'")
