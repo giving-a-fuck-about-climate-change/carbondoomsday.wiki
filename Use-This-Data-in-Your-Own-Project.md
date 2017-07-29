@@ -2,7 +2,7 @@
 ## How can we apply climate data in new ways?
 * Art Exhibits: Artist and Designer Purin Phanichphant says that "climate change must be felt not understood". How might the Carbon Doomsday API power work like Purin's ["Feel The Warming"](http://purincess.com/Feel-The-Warming) and ["Connect Our Efforts"](http://purincess.com/Connect-Our-Efforts)?
 * Gaming: How might up-to-date carbon dioxide data enrich a VR game?
-* Economics: "I'll bet you $100 that we hit 425 ppm of carbon dioxide on or before 12/31/2024"
+* Economics: "I'll bet you $100 that we hit 425 ppm of atmospheric carbon dioxide on or before 12/31/2024"
 * And how can we stimulate the creation of more "Open Climate" APIs, beyond what carbon dioxide featured on Carbon Doomsday?
 
 ## Submit An Idea
