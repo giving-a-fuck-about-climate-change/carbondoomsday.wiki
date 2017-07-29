@@ -1,1 +1,65 @@
-Welcome to the carbondoomsday wiki!
+* Table Of Contents
+  * [Motivation](#motivation)
+  * [The Carbon Doomsday Team](#the-carbon-doomsday-team)
+  * [Data Sources](#data-sources)
+  * [Use This Data in Your Own Project](#use-this-data-in-your-own-project)
+      * [How can we apply climate data in new ways?](#how-can-we-apply-climate-data-in-new-ways-)
+      * [Submit An Idea](#submit-an-idea)
+      * [Full List of Project Ideas](#full-list-of-project-ideas)
+
+
+# Motivation
+What if tracking climate change was as easy as checking the price of Bitcoin?
+
+![First mockup](http://carbondoomsday.com/assets/mockup.png)
+(Download the mockup `.sketch` file [here](https://files.gitter.im/giving-a-fuck-about-climate-change/Lobby/VCrG/Global-Average-CO2.sketch))
+
+Every day, NOAA scientists carefully measure the carbon dioxide in Earth's
+atmosphere from Mauna Loa, Hawaii. This important data is public but hard to
+digest. We want to empower everyone around the world to use it.
+
+So we built the world's first open API for climate change:
+api.carbondoomsday.com This enables anyone to enhance NOAA's carbon dioxide
+data by building charts, sensor networks, and more.
+
+Like the NOAA data, all our work is public. Our code is open source on Github.
+Today we are a growing team of 8 people, including programmers, designers, and
+marketers from the USA, Germany, and Ireland.
+
+# The Carbon Doomsday Team
+* Dan Walsh, Digital Marketer, San Francisco, USA
+* Daniel Hahler, Backend dev, Berlin, Germany
+* Elliott Sencan, JS frontend dev, San Diego, USA
+* Luke Murphy, Lead Developer (Backend/python), Cork, Ireland
+* Martin O’Grady, JS frontend, Berlin, Germany
+* Purin Phanichphant, Lead Designer (UX/UI), San Francisco, USA
+* Tito Jankowski, Water boy, San Francisco, USA
+* vrde, Frontend/Backend, Berlin, Germany
+* wickedwitch, Backend dev, Berlin, Germany
+
+# Data Sources
+All this data is thanks to the work of scientists at NOAA's ESRL who
+painstakingly measured carbon dioxide every day since 1958. The data is free
+and public.
+
+But this data needs to be more accessible. And that's where Carbon Doomsday
+comes in. We've built a web API and real-time chart of carbon dioxide data.
+
+Please see our most up to date list of sources in [views.py](https://github.com/giving-a-fuck-about-climate-change/carbondoomsday/blob/fc3d5cfc71a4f971ef9c3d2a182158ec7d3ec591/carbondoomsday/measurements/views.py#L13-L34).
+
+# Use This Data in Your Own Project
+
+## How can we apply climate data in new ways?
+* Art Exhibits: Artist and Designer Purin Phanichphant says that "climate change must be felt not understood". How might the Carbon Doomsday API power work like Purin's ["Feel The Warming"](http://purincess.com/Feel-The-Warming) and ["Connect Our Efforts"](http://purincess.com/Connect-Our-Efforts)?
+* Gaming: How might up-to-date carbon dioxide data enrich a VR game?
+* Economics: "I'll bet you $100 that we hit 425 ppm of atmospheric carbon dioxide on or before 12/31/2024"
+* And how can we stimulate the creation of more "Open Climate" APIs, beyond what carbon dioxide featured on Carbon Doomsday?
+
+## Submit An Idea
+If you have an idea or a potential solution that would use the Carbon Doomsday API and want to share it with us, [Click here to share your idea](https://docs.google.com/forms/d/e/1FAIpQLScWObxJHjnV8uMW9ywqZRo2kgFYNZKmE7aGfhrsTxS-yWXGhw/viewform).
+
+## Full List of Project Ideas
+Here's all the great ideas we've seen for using the Carbon Doomsday API: [Click here to see list of all API ideas](https://docs.google.com/spreadsheets/d/1K2vnUnuCoTadRY-8XpUz9sH4JrzAX9odLnniiOa1780/edit?usp=sharing)
+
+A Photo of Purin Phanichphant's "Connect Our Efforts"_ ([http://purincess.com](http://purincess.com))
+![Purin Phanichphant's "Connect Our Efforts"](http://payload512.cargocollective.com/1/11/366961/12545237/PortfolioSlides2.013_670.png "Purin Phanichphant's 'Connect Our Efforts'")
