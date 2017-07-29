@@ -6,6 +6,7 @@
       * [How can we apply climate data in new ways?](#how-can-we-apply-climate-data-in-new-ways)
       * [Submit An Idea](#submit-an-idea)
       * [Full List of Project Ideas](#full-list-of-project-ideas)
+  * [Media Coverage](#media-coverage)
 
 
 # Motivation
@@ -63,3 +64,10 @@ Here's all the great ideas we've seen for using the Carbon Doomsday API: [Click 
 
 A Photo of Purin Phanichphant's "Connect Our Efforts"_ ([http://purincess.com](http://purincess.com))
 ![Purin Phanichphant's "Connect Our Efforts"](http://payload512.cargocollective.com/1/11/366961/12545237/PortfolioSlides2.013_670.png "Purin Phanichphant's 'Connect Our Efforts'")
+
+# Media Coverage
+
+  * We were featured on [HackADay]. Review the [chat log here].
+
+[HackADay]: https://hackaday.io/event/25601-climate-change-hack-chat
+[chat log here]: https://hackaday.io/event/25601-climate-change-hack-chat/log/62377-climate-change-hack-chat-transcript
