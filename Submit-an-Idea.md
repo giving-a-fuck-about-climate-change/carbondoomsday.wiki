@@ -5,7 +5,7 @@
 * Economics: "I'll bet you $100 that we hit 425 ppm of carbon dioxide on or before 12/31/2024"
 * And how can we stimulate the creation of more "Open Climate" APIs, beyond what carbon dioxide featured on Carbon Doomsday?
 
-![Purin Phanichphant's "Connect Our Efforts"](http://payload512.cargocollective.com/1/11/366961/12545237/PortfolioSlides2.013_670.png)
+![Purin Phanichphant's "Connect Our Efforts"](http://payload512.cargocollective.com/1/11/366961/12545237/PortfolioSlides2.013_670.png "Purin Phanichphant's 'Connect Our Efforts'")
 
 ## Submit An Idea
 If you have an idea or a potential solution that would use the Carbon Doomsday API and want to share it with us, [please use this form.](https://docs.google.com/forms/d/e/1FAIpQLScWObxJHjnV8uMW9ywqZRo2kgFYNZKmE7aGfhrsTxS-yWXGhw/viewform).
