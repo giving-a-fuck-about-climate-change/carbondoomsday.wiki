@@ -6,12 +6,4 @@ But this data needs to be more accessible. And that's where Carbon Doomsday come
 [http://api.carbondoomsday.com](http://api.carbondoomsday.com)
 
 ## Source Data
-This data is made available through the good work of the people at the Mauna Loa Observatory. Their release notes say:
-> These data are made freely available to the public and the scientific community in the belief that their wide dissemination will lead to greater understanding and new scientific insights.
-
-We currently scrape the following sources:
-* [co2_mlo_weekly.csv]
-* [co2_mlo_surface-insitu_1_ccgg_DailyData.txt]
-* [weekly_mlo.csv]
-
 For the most up-to-date source list, view our list of data sources in [views.py in our Github repository](https://github.com/giving-a-fuck-about-climate-change/carbondoomsday/blob/fc3d5cfc71a4f971ef9c3d2a182158ec7d3ec591/carbondoomsday/measurements/views.py).
