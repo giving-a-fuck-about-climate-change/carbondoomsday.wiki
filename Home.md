@@ -3,7 +3,7 @@
   * [The Carbon Doomsday Team](#the-carbon-doomsday-team)
   * [Data Sources](#data-sources)
   * [Use This Data in Your Own Project](#use-this-data-in-your-own-project)
-      * [How can we apply climate data in new ways?](#how-can-we-apply-climate-data-in-new-ways-)
+      * [How can we apply climate data in new ways?](#how-can-we-apply-climate-data-in-new-ways)
       * [Submit An Idea](#submit-an-idea)
       * [Full List of Project Ideas](#full-list-of-project-ideas)
 
