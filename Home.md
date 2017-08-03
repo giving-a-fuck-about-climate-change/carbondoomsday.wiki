@@ -68,6 +68,8 @@ A Photo of Purin Phanichphant's "Connect Our Efforts"_ ([http://purincess.com](h
 # Media Coverage
 
   * We were featured on [HackADay]. Review the [chat log here].
+  * [Here's a photo] of Tito at Mauna Loa Observatory (where we source our data).
 
 [HackADay]: https://hackaday.io/event/25601-climate-change-hack-chat
 [chat log here]: https://hackaday.io/event/25601-climate-change-hack-chat/log/62377-climate-change-hack-chat-transcript
+[Here's a photo]: https://photos.google.com/share/AF1QipNGtjAORfNkRHJIdltQJQbUrbWinVUyTMlrO9KElXeBJrjpjXcl2W6Z1_HCz7Vfhw/photo/AF1QipP5kP2e08PCYumZhO5dw0VMgwYHf4XR3CNhE9iU?key=Rl9pMVNWeFpyaUp3RFFySWVOMDhTMUNGbUtZdWt3
