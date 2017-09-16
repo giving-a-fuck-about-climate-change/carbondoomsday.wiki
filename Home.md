@@ -50,10 +50,10 @@ Please see our most up to date list of sources in [views.py](https://github.com/
 
 # Contribute
 ## How To Help
-1 Sponsor App Hosting: We spend $25/momth to host the project on Heroku
+1. Sponsor App Hosting: We spend $25/momth to host the project on Heroku
 Connections
-2 Establish Scientific Credibility: Want to be a science advisor for the project, or know a scientist who should be connected?
-3 Build the Developer Community: Give Us A Star on Github
+2. Establish Scientific Credibility: Want to be a science advisor for the project, or know a scientist who should be connected?
+3. Build the Developer Community: Give Us A Star on Github
 
 ## How can we apply climate data in new ways?
 * Art Exhibits: Artist and Designer Purin Phanichphant says that "climate change must be felt not understood". How might the Carbon Doomsday API power work like Purin's ["Feel The Warming"](http://purincess.com/Feel-The-Warming) and ["Connect Our Efforts"](http://purincess.com/Connect-Our-Efforts)?
