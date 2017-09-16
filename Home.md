@@ -65,11 +65,16 @@ Here's all the great ideas we've seen for using the Carbon Doomsday API: [Click 
 A Photo of Purin Phanichphant's "Connect Our Efforts"_ ([http://purincess.com](http://purincess.com))
 ![Purin Phanichphant's "Connect Our Efforts"](http://payload512.cargocollective.com/1/11/366961/12545237/PortfolioSlides2.013_670.png "Purin Phanichphant's 'Connect Our Efforts'")
 
-# Media Coverage
+# In the News
 
-  * We were featured on [HackADay]. Review the [chat log here].
+  * Featured on [HackADay]. Review the [chat log here].
   * [Here's a photo] of Tito at Mauna Loa Observatory (where we source our data).
+  * Featured at the [New Context Conference] in Tokyo, hosted by MIT Media Lab director Joi Ito
+  * [No One Gives A Fuck About Climate Change] made the front page of [HackerNews] and kicked off our project.
 
 [HackADay]: https://hackaday.io/event/25601-climate-change-hack-chat
 [chat log here]: https://hackaday.io/event/25601-climate-change-hack-chat/log/62377-climate-change-hack-chat-transcript
 [Here's a photo]: https://photos.google.com/share/AF1QipNGtjAORfNkRHJIdltQJQbUrbWinVUyTMlrO9KElXeBJrjpjXcl2W6Z1_HCz7Vfhw/photo/AF1QipP5kP2e08PCYumZhO5dw0VMgwYHf4XR3CNhE9iU?key=Rl9pMVNWeFpyaUp3RFFySWVOMDhTMUNGbUtZdWt3
+[New Context Conference]: http://ncc.garage.co.jp/en/
+[No One Gives A Fuck About Climate Change]: http://titojankowski.com/no-one-gives-a-fck-about-climate-change/
+[HackerNews]: https://news.ycombinator.com/item?id=14492180
