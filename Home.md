@@ -49,11 +49,15 @@ comes in. We've built a web API and real-time chart of carbon dioxide data.
 Please see our most up to date list of sources in [views.py](https://github.com/giving-a-fuck-about-climate-change/carbondoomsday/blob/fc3d5cfc71a4f971ef9c3d2a182158ec7d3ec591/carbondoomsday/measurements/views.py#L13-L34).
 
 # Contribute
-## 3 Easy Ways To Give A Fuck
+## Give A Fuck in 30 Seconds
 1. Sponsor the App Hosting: We spend $25/momth to host the project on Heroku
 Connections
-2. Establish the Scientific Credibility: Want to be a science advisor for the project, or know a scientist who should be connected?
-3. Build the Developer Community: Give us a star on Github - [click here and click star]
+2. Grow our developer community: Give us a star on Github - [click here and click star]
+
+## Other Needs
+1. Raise our Google rank for "climate change chart": Use your blog or website to backlink our project from your website. This anchor tag
+    <a href="http://carbondoomsday.com">climate change chart<\a>
+2. Help Establish Scientific Credibility: Want to be a science advisor for the project, or know a scientist who should be connected?
 
 ## New Ideas: How can we apply climate data in new ways?
 * Art Exhibits: Artist and Designer Purin Phanichphant says that "climate change must be felt not understood". How might the Carbon Doomsday API power work like Purin's ["Feel The Warming"](http://purincess.com/Feel-The-Warming) and ["Connect Our Efforts"](http://purincess.com/Connect-Our-Efforts)?
