@@ -49,11 +49,11 @@ comes in. We've built a web API and real-time chart of carbon dioxide data.
 Please see our most up to date list of sources in [views.py](https://github.com/giving-a-fuck-about-climate-change/carbondoomsday/blob/fc3d5cfc71a4f971ef9c3d2a182158ec7d3ec591/carbondoomsday/measurements/views.py#L13-L34).
 
 # Contribute
-## Give A Fuck: How To
+## How To Give A Fuck
 1. Sponsor App Hosting: We spend $25/momth to host the project on Heroku
 Connections
 2. Establish Scientific Credibility: Want to be a science advisor for the project, or know a scientist who should be connected?
-3. Build the Developer Community: Give Us A Star on Github
+3. Build the Developer Community: Give us a star on Github - [click here and click star]
 
 ## New Ideas: How can we apply climate data in new ways?
 * Art Exhibits: Artist and Designer Purin Phanichphant says that "climate change must be felt not understood". How might the Carbon Doomsday API power work like Purin's ["Feel The Warming"](http://purincess.com/Feel-The-Warming) and ["Connect Our Efforts"](http://purincess.com/Connect-Our-Efforts)?
@@ -72,7 +72,7 @@ A Photo of Purin Phanichphant's "Connect Our Efforts"_ ([http://purincess.com](h
 
 # In the News
 
-  * Featured on [HackADay]. Review the [chat log here].
+  * Featured on [HackADay] Hack Chat. Review the [chat log here].
   * [Here's a photo] of Tito at Mauna Loa Observatory (where we source our data).
   * Featured at the [New Context Conference] in Tokyo, hosted by MIT Media Lab director Joi Ito
   * [No One Gives A Fuck About Climate Change] made the front page of [HackerNews] and kicked off our project.
