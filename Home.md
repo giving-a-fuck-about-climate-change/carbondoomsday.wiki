@@ -49,22 +49,22 @@ comes in. We've built a web API and real-time chart of carbon dioxide data.
 Please see our most up to date list of sources in [views.py](https://github.com/giving-a-fuck-about-climate-change/carbondoomsday/blob/fc3d5cfc71a4f971ef9c3d2a182158ec7d3ec591/carbondoomsday/measurements/views.py#L13-L34).
 
 # Contribute
-## How To Help
+## Give A Fuck: How To
 1. Sponsor App Hosting: We spend $25/momth to host the project on Heroku
 Connections
 2. Establish Scientific Credibility: Want to be a science advisor for the project, or know a scientist who should be connected?
 3. Build the Developer Community: Give Us A Star on Github
 
-## How can we apply climate data in new ways?
+## New Ideas: How can we apply climate data in new ways?
 * Art Exhibits: Artist and Designer Purin Phanichphant says that "climate change must be felt not understood". How might the Carbon Doomsday API power work like Purin's ["Feel The Warming"](http://purincess.com/Feel-The-Warming) and ["Connect Our Efforts"](http://purincess.com/Connect-Our-Efforts)?
 * Gaming: How might up-to-date carbon dioxide data enrich a VR game?
 * Economics: "I'll bet you $100 that we hit 425 ppm of atmospheric carbon dioxide on or before 12/31/2024"
 * And how can we stimulate the creation of more "Open Climate" APIs, beyond what carbon dioxide featured on Carbon Doomsday?
 
-### Submit An Idea
+## Submit An Idea
 If you have an idea or a potential solution that would use the Carbon Doomsday API and want to share it with us, [Click here to share your idea](https://docs.google.com/forms/d/e/1FAIpQLScWObxJHjnV8uMW9ywqZRo2kgFYNZKmE7aGfhrsTxS-yWXGhw/viewform).
 
-### Full List of Project Ideas
+## Full List of Project Ideas
 Here's all the great ideas we've seen for using the Carbon Doomsday API: [Click here to see list of all API ideas](https://docs.google.com/spreadsheets/d/1K2vnUnuCoTadRY-8XpUz9sH4JrzAX9odLnniiOa1780/edit?usp=sharing)
 
 A Photo of Purin Phanichphant's "Connect Our Efforts"_ ([http://purincess.com](http://purincess.com))
