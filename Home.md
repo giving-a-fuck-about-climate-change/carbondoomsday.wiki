@@ -50,10 +50,12 @@ Please see our most up to date list of sources in [views.py](https://github.com/
 
 # Contribute
 ## Give A Fuck in 5 Seconds
-1. Give us a star on Github - [click here and click star].
+1. Give us a star on Github - <!-- Place this tag where you want the button to render. -->
+<a class="github-button" href="https://github.com/giving-a-fuck-about-climate-change/carbondoomsday" data-size="large" data-show-count="true" aria-label="Star giving-a-fuck-about-climate-change/carbondoomsday on GitHub">Star</a>
+(code from here https://buttons.github.io)
 
 ## Give A Fuck in 10 minutes
-1. Raise our Google rank for "climate change chart": Use your blog or website to backlink our project from your website. This anchor tag
+1. Help us get to #1 on Google. Raise our Google rank for "climate change chart": Use your blog or website to backlink our project from your website. This anchor tag
     <a href="http://carbondoomsday.com">climate change chart<\a>
 2. Help Establish Scientific Credibility: Want to be a science advisor for the project, or know a scientist who should be connected?
 3. Submit a New Idea: How can we apply climate data in new ways?
