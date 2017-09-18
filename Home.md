@@ -1,12 +1,12 @@
 * Table Of Contents
-  * [Motivation](#motivation)
-  * [The Carbon Doomsday Team](#the-carbon-doomsday-team)
+  * [Mission](#mission)
+  * [Team](#team)
   * [Data Sources](#data-sources)
-  * [Use This Data in Your Own Project](#use-this-data-in-your-own-project)
+  * [Contribute](#contribute)
       * [How can we apply climate data in new ways?](#how-can-we-apply-climate-data-in-new-ways)
       * [Submit An Idea](#submit-an-idea)
       * [Full List of Project Ideas](#full-list-of-project-ideas)
-  * [Media Coverage](#media-coverage)
+  * [In the News](#in-the-news)
 
 
 # Mission
@@ -16,17 +16,16 @@ Every day, NOAA scientists carefully measure the carbon dioxide in Earth's
 atmosphere from Mauna Loa, Hawaii. This important data is public but hard to
 digest. We want to empower everyone around the world to use it.
 
-So we built it. 
+So we built carbondoomsday.com to chart carbon dioxide levels.
 
-We built the world's first open API for climate change:
-api.carbondoomsday.com This enables anyone to enhance NOAA's carbon dioxide
+Our chart is powered by the world's first open API for climate change:
+api.carbondoomsday.com. This enables anyone to enhance NOAA's carbon dioxide
 data by building charts, sensor networks, and more.
 
-Like the NOAA data, all our work is public. Our code is open source on Github.
-Today we are a growing team of 8 people, including programmers, designers, and
+Our code is open source on Github. We are a growing team of 8 people, including programmers, designers, and
 marketers from the USA, Holland, and Germany.
 
-# The Carbon Doomsday Team
+# Team
 * Dan Walsh, Digital Marketer, San Francisco, USA
 * Daniel Hahler, Backend dev, Berlin, Germany
 * Elliott Sencan, JS frontend dev, San Diego, USA
