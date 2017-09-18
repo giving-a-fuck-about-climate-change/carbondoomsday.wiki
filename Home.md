@@ -9,23 +9,22 @@
   * [Media Coverage](#media-coverage)
 
 
-# Motivation
+# Mission
 What if tracking climate change was as easy as checking the price of Bitcoin?
-
-![First mockup](http://carbondoomsday.com/assets/mockup.png)
-(Download the mockup `.sketch` file [here](https://files.gitter.im/giving-a-fuck-about-climate-change/Lobby/VCrG/Global-Average-CO2.sketch))
 
 Every day, NOAA scientists carefully measure the carbon dioxide in Earth's
 atmosphere from Mauna Loa, Hawaii. This important data is public but hard to
 digest. We want to empower everyone around the world to use it.
 
-So we built the world's first open API for climate change:
+So we built it. 
+
+We built the world's first open API for climate change:
 api.carbondoomsday.com This enables anyone to enhance NOAA's carbon dioxide
 data by building charts, sensor networks, and more.
 
 Like the NOAA data, all our work is public. Our code is open source on Github.
 Today we are a growing team of 8 people, including programmers, designers, and
-marketers from the USA, Germany, and Ireland.
+marketers from the USA, Holland, and Germany.
 
 # The Carbon Doomsday Team
 * Dan Walsh, Digital Marketer, San Francisco, USA
@@ -50,9 +49,9 @@ Please see our most up to date list of sources in [views.py](https://github.com/
 
 # Contribute
 ## Give A Fuck in 5 Seconds
-1. Give us a star on Github - <!-- Place this tag where you want the button to render. -->
+1. Give us a star on Github. Click here: <!-- Place this tag where you want the button to render. -->
 <a class="github-button" href="https://github.com/giving-a-fuck-about-climate-change/carbondoomsday" data-size="large" data-show-count="true" aria-label="Star giving-a-fuck-about-climate-change/carbondoomsday on GitHub">Star</a>
-(code from here https://buttons.github.io)
+(needs header code from here https://buttons.github.io)
 
 ## Give A Fuck in 10 minutes
 1. Help us get to #1 on Google. Raise our Google rank for "climate change chart": Use your blog or website to backlink our project from your website. This anchor tag
@@ -70,15 +69,15 @@ If you have an idea or a potential solution that would use the Carbon Doomsday A
 Full List of Project Ideas
 All the great ideas we've seen for using the Carbon Doomsday API: [Click here to see list of all API ideas](https://docs.google.com/spreadsheets/d/1K2vnUnuCoTadRY-8XpUz9sH4JrzAX9odLnniiOa1780/edit?usp=sharing)
 
-A Photo of Purin Phanichphant's "Connect Our Efforts"_ ([http://purincess.com](http://purincess.com))
+A Photo of Purin Phanichphant's "Connect Our Efforts" ([http://purincess.com](http://purincess.com))
 ![Purin Phanichphant's "Connect Our Efforts"](http://payload512.cargocollective.com/1/11/366961/12545237/PortfolioSlides2.013_670.png "Purin Phanichphant's 'Connect Our Efforts'")
 
 # In the News
 
-  * Featured on [HackADay] Hack Chat. Review the [chat log here].
-  * [Here's a photo] of Tito at Mauna Loa Observatory (where we source our data).
+  * Featured on the [HackADay] Hack Chat. Review the [chat log here].
+  * [Here's a photo] of Tito at Mauna Loa Observatory where we source our data. Thank you to NOAA scientist Aiden Colton for the tour and discussion!
   * Featured at the [New Context Conference] in Tokyo, hosted by MIT Media Lab director Joi Ito
-  * [No One Gives A Fuck About Climate Change] made the front page of [HackerNews] and kicked off our project.
+  * [No One Gives A Fuck About Climate Change] made the front page of [HackerNews] and kicked off our project!
 
 [HackADay]: https://hackaday.io/event/25601-climate-change-hack-chat
 [chat log here]: https://hackaday.io/event/25601-climate-change-hack-chat/log/62377-climate-change-hack-chat-transcript
