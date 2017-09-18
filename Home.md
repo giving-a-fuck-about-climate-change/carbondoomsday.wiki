@@ -73,6 +73,8 @@ A Photo of Purin Phanichphant's "Connect Our Efforts" ([http://purincess.com](ht
 
 # In the News
 
+Read the latest about our project in the news!
+
   * Featured on the [HackADay] Hack Chat. Review the [chat log here].
   * [Here's a photo] of Tito at Mauna Loa Observatory where we source our data. Thank you to NOAA scientist Aiden Colton for the tour and discussion!
   * Featured at the [New Context Conference] in Tokyo, hosted by MIT Media Lab director Joi Ito
