@@ -35,6 +35,7 @@ marketers from the USA, Holland, and Germany.
 * Tito Jankowski, Water boy, San Francisco, USA
 * vrde, Frontend/Backend, Berlin, Germany
 * wickedwitch, Backend dev, Berlin, Germany
+* Stephanie Tassone, Frontend Developer, Berlin, Germany
 
 # Data Sources
 All this data is thanks to the work of scientists at NOAA's ESRL who
