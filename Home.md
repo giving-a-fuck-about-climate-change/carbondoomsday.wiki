@@ -38,14 +38,32 @@ marketers from the USA, Holland, and Germany.
 * Stephanie Tassone, Frontend Developer, Berlin, Germany
 
 # Data Sources
-All this data is thanks to the work of scientists at NOAA's ESRL who
-painstakingly measured carbon dioxide every day since 1958. The data is free
-and public.
 
-But this data needs to be more accessible. And that's where Carbon Doomsday
-comes in. We've built a web API and real-time chart of carbon dioxide data.
+The platform currently has daily CO2 measurements from as far back as 1958.
 
-Please see our most up to date list of sources in [views.py](https://github.com/giving-a-fuck-about-climate-change/carbondoomsday/blob/fc3d5cfc71a4f971ef9c3d2a182158ec7d3ec591/carbondoomsday/measurements/views.py#L13-L34).
+Having access to this data is thanks to the fantastic work of scientists at
+[NOAA's Earth System Research Laboratory] who painstakingly measured carbon
+dioxide every day since 1958. The data is free and public. However, this data
+needs to be more accessible. They expose the data via FTP in CSV or plain text
+format.
+
+[NOAA's Earth System Research Laboratory]: https://www.esrl.noaa.gov/
+
+Let's take a look at those sources. We currently take measurements from:
+
+  * [co2_mlo_weekly.csv]
+  * [co2_mlo_surface-insitu_1_ccgg_DailyData.txt]
+  * [weekly_mlo.csv]
+
+[co2_mlo_weekly.csv]: https://www.esrl.noaa.gov/gmd/webdata/ccgg/trends/co2_mlo_weekly.csv
+[co2_mlo_surface-insitu_1_ccgg_DailyData.txt]: ftp://aftp.cmdl.noaa.gov/data/trace_gases/co2/in-situ/surface/mlo/co2_mlo_surface-insitu_1_ccgg_DailyData.txt
+[weekly_mlo.csv]: http://scrippsco2.ucsd.edu/sites/default/files/data/in_situ_co2/weekly_mlo.csv
+
+As you can see, the format makes it difficult for consumers to easily and
+reliably parse. Our platform scrapes and parses this data every hour and
+updates our database with any new or updated values that may be present. We
+handle any parsing errors so you don't have to. We expose the data so you can
+just build things with it.
 
 # Contribute
 ## Give A Fuck in 5 Seconds
