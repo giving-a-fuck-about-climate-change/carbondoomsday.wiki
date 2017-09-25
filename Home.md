@@ -39,6 +39,8 @@ marketers from the USA, Holland, and Germany.
 
 # Data Sources
 
+FIXME: https://docs.google.com/document/d/1zQX1z-O171oQzH3nhV_AuL17036dJ9vl99EYY94lYGg/edit#heading=h.mje5fu9pg0eh
+
 The platform currently has daily CO2 measurements from as far back as 1958.
 
 Having access to this data is thanks to the fantastic work of scientists at
