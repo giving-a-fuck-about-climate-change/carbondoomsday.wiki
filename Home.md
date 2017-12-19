@@ -100,6 +100,7 @@ Read the latest about our project in the news!
   * [Here's a photo] of Tito at Mauna Loa Observatory where we source our data. Thank you to NOAA scientist Aiden Colton for the tour and discussion!
   * Featured at the [New Context Conference] in Tokyo, hosted by MIT Media Lab director Joi Ito
   * [No One Gives A Fuck About Climate Change] made the front page of [HackerNews] and kicked off our project!
+  * http://datadrivenjournalism.net/featured_projects/carbon_doomsday_tracking_co2_since_1958
 
 [HackADay]: https://hackaday.io/event/25601-climate-change-hack-chat
 [chat log here]: https://hackaday.io/event/25601-climate-change-hack-chat/log/62377-climate-change-hack-chat-transcript
